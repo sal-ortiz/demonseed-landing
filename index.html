@@ -234,46 +234,46 @@
     <script>
 
       let arriveTimestamp, leaveTimestamp, destination;
-
-      const apiURL = "https://api.demonseedsouthside.com/visitor";
-
-      document.addEventListener("DOMContentLoaded", (evt) => {
-        arriveTimestamp = Date.now();
-        destination = null;
-      });
-
-      document.addEventListener("visibilitychange", () => {
-
-        if (document.visibilityState === "hidden") {
-          leaveTimestamp = Date.now();
-
-          const data = {
-            start: arriveTimestamp,
-            end: leaveTimestamp,
-            dest: destination
-          };
-
-          const payload = {
-            method: 'POST',
-            headers: {
-              'Content-Type': 'application/json'
-            },
-
-            body: JSON.stringify(data),
-          };
-
-          fetch(apiURL, payload)
-            .catch((error) => {
-              // fail silently
-              console.debug('WARNING: stats endpoint failure.', error);
-            });
-
-        } else if (document.visibilityState === "visible") {
-          destination = null;
-          arriveTimestamp = Date.now();
-        }
-
-      });
+//
+//      const apiURL = "https://api.demonseedsouthside.com/visitor";
+//
+//      document.addEventListener("DOMContentLoaded", (evt) => {
+//        arriveTimestamp = Date.now();
+//        destination = null;
+//      });
+//
+//      document.addEventListener("visibilitychange", () => {
+//
+//        if (document.visibilityState === "hidden") {
+//          leaveTimestamp = Date.now();
+//
+//          const data = {
+//            start: arriveTimestamp,
+//            end: leaveTimestamp,
+//            dest: destination
+//          };
+//
+//          const payload = {
+//            method: 'POST',
+//            headers: {
+//              'Content-Type': 'application/json'
+//            },
+//
+//            body: JSON.stringify(data),
+//          };
+//
+//          fetch(apiURL, payload)
+//            .catch((error) => {
+//              // fail silently
+//              console.debug('WARNING: stats endpoint failure.', error);
+//            });
+//
+//        } else if (document.visibilityState === "visible") {
+//          destination = null;
+//          arriveTimestamp = Date.now();
+//        }
+//
+//      });
 
     </script>
 
