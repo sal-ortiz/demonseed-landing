@@ -139,45 +139,45 @@
         -webkit-text-stroke: 1px black;
       }
 
-      .album #providers {
+      .album #streaming-section {
         width: 100%;
         display: inline-block;
         text-align: center;
       }
 
-      #providers .provider-logo {
+      #streaming-section .provider-logo {
         margin: 12px 20px 12px 20px;
       }
 
-      #providers #apple-logo {
+      #streaming-section #apple-logo {
         width: 105px;
       }
 
-      #providers #spotify-logo {
+      #streaming-section #spotify-logo {
         width: 160px;
       }
 
-      #providers #pandora-logo {
+      #streaming-section #pandora-logo {
         width: 100px;
       }
 
-      #providers #bandcamp-logo {
+      #streaming-section #bandcamp-logo {
         width: 180px;
       }
 
-      #providers #youtube-logo {
+      #streaming-section #youtube-logo {
         width: 140px;
       }
 
-      #providers #amazon-logo {
+      #streaming-section #amazon-logo {
         width: 90px;
       }
 
-      #providers #iheart-radio-logo {
+      #streaming-section #iheart-radio-logo {
         width: 160px;
       }
 
-      #providers #deezer-logo {
+      #streaming-section #deezer-logo {
         width: 160px;
       }
 
@@ -303,9 +303,11 @@
   <body>
 
     <div id="page-header">
-      <a href="#releases-section"><p>Releases</p></a>
-      <a href="#social-section"><p>Social</p></a>
-      <a href="https://demonseed666.bandcamp.com/album/demonseed" target="_blank" rel="noopener noreferrer"><p>Merch</p></a>
+      <a href="#releases-section" title="Current Released"><p>Releases</p></a>
+      <a href="#streaming-section" title="Streaming Services"><p>Streaming</p></a>
+      <a href="#social-section" title="Social Media"><p>Social</p></a>
+      <!--<a href="https://demonseed666.bandcamp.com/album/demonseed" title="Merchandise" target="_blank" rel="noopener noreferrer"><p>Merch</p></a>-->
+      <a href="merch.html" title="Merchandise" target="_blank" rel="noopener noreferrer"><p>Merch</p></a>
     </div>
 
     <div id="page-content">
@@ -317,7 +319,7 @@
         <img class="cover" src="img/2026-album-cover-BWnR.png"/>
         <p class="caption">Now Streaming On</p>
 
-        <div id="providers">
+        <div id="streaming-section">
           <a href="https://open.spotify.com/artist/0dewnS00YMGjRxsfuU5Ksl?si=ETJwXkEqQEqoolhiemxx_w&utm_source=copy-link" onclick="destination=this.href;" target="_blank" rel="noopener noreferrer"><img id="spotify-logo" class="provider-logo" title="Spotify" src="img/Spotify_Full_Logo_RGB_Green.png"/></a>
           <!--<a href="https://www.pandora.com/" onclick="destination=this.href;" target="_blank" rel="noopener noreferrer"><img id="pandora-logo" class="provider-logo" title="Pandora" src="img/pandora-logo-trans.png"/></a>-->
           <!--<a href="https://demonseed666.bandcamp.com/album/demonseed" onclick="destination=this.href;" target="_blank" rel="noopener noreferrer"><img id="bandcamp-logo" class="provider-logo" title="Bandcamp" src="img/bandcamp-logo-vector.png"/></a>-->
