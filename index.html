@@ -8,9 +8,8 @@
 
       @font-face {
         font-family: "Rademos";
-        src: url("fonts/Rademos.ttf") format("truetype");
-        /*font-weight: normal;*/
-        /*font-style: normal; */
+        src: url("fonts/Rademos.woff2") format("woff2"), url("fonts/Rademos.ttf") format("truetype");
+        font-display: swap;
       }
 
       a {
@@ -187,6 +186,10 @@
         width: 160px;
       }
 
+      #page-content #social-section {
+        text-align: center;
+      }
+
       #social-section #services {
         width: 100%;
         display: inline-block;
@@ -194,18 +197,18 @@
       }
 
       #social-section .caption {
+        display: inline-block; /* Prevents transform clipping on full-width block <p> tags */
+
         color: white;
-        text-align: center;
 
         font-family: "Rademos", serif;
         font-size: 32pt;
 
-        transform: scaleX(1.5);
+        transform: scaleX(1.5) translateZ(0); /* Forces immediate GPU paint */
         transform-origin: center;
-
-        margin: 72px 60px 48px 60px;
-
         -webkit-text-stroke: 1px black;
+
+        margin: 72px auto 48px auto;
       }
 
       #services a {
