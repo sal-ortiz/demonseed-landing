@@ -85,6 +85,9 @@
 
       #releases-section, #streaming-section, #social-section {
         scroll-margin-top: 100px;
+
+        position: relative;
+        z-index: 1; /* Keeps content safely above #background-img (-10) */
       }
 
       #page-content #background-img {
