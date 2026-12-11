@@ -141,6 +141,21 @@
     width: 800px;
   }
 
+  #streaming-section .caption {
+    color: white;
+    text-align: center;
+
+    margin: 20px 0px 40px 0px;
+    font-family: "Rademos", serif;
+    font-size: 36pt;
+
+    transform: scaleX(1.5);
+    transform-origin: center;
+
+    -webkit-text-stroke: 1px black;
+
+  }
+
   #streaming-section .provider-logo {
     margin: 12px 20px 12px 20px;
 
